@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://learnhindiwithmamta.netlify.app/sitemap.xml
+Sitemap: https://learnhindiwithmamta.com/sitemap.xml
